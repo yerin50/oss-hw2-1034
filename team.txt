@@ -1,3 +1,3 @@
 project: oss-hw2-1034
 owner: hanyerin
-status: main-hanyerin
+status: merged-1034 by hanyerin
